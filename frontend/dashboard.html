@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Patient Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Patient Dashboard</h2>
+
+    <p style="text-align:center;">🔒 Records Status: Encrypted</p>
+
+    <label>
+      <input type="checkbox" id="consent">
+      Allow hospital access
+    </label>
+
+    <h3>Medical History</h3>
+    <ul id="timeline"></ul>
+
+    <button onclick="loadRecords()">Load Records</button>
+    <button class="emergency" onclick="emergency()">Emergency Access</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

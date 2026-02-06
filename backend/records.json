@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2024-01-10",
+    "hospital": "City Hospital",
+    "summary": "Blood Test"
+  },
+  {
+    "date": "2024-03-02",
+    "hospital": "Care Clinic",
+    "summary": "X-Ray Chest"
+  }
+]
